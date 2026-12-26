@@ -1,0 +1,61 @@
+name: My program has an error or shows no output
+description: The compiler shows an error, or you do not see the output of your program.
+title: "[Turbo C++] "
+labels: ["turbo c++"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The editor and the compiler are the original Turbo C++ from the 1990s. We cannot change them, but we can often help.
+
+        **Try this first:**
+        - **You do not see the output:** press **Alt+F5**.
+        - **"Unable to open include file":** check the [directories](https://developerinsider.co/turbo-cpp-error-unable-to-open-include-file-stdio-h/).
+        - **"Declaration is not allowed here":** in a `.C` file, write all variables at the top, before `clrscr();`.
+        - **C++ from a new book or website:** write `#include <iostream.h>` and remove `using namespace std;`.
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is the problem?
+      options:
+        - The compiler shows an error
+        - I do not see the output, or it closes at once
+        - A graphics program does not work
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: program
+    attributes:
+      label: Your program
+      description: Copy the whole program. A picture of the code is fine too, then write "see picture".
+      render: c
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What does Turbo C++ show?
+      description: Copy the error message, or write what you see and what you expected.
+      placeholder: "Example: Error PRIME.C 6: Declaration is not allowed here"
+    validations:
+      required: true
+      min_length: 10
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Windows 11
+        - Windows 10
+        - Windows 8 or 8.1
+        - Windows 7
+        - Mac with Apple silicon (M1 or newer)
+        - Mac with Intel processor
+    validations:
+      required: true
+  - type: upload
+    id: picture
+    attributes:
+      label: Picture
+      description: Not required. A photo from your phone is fine.

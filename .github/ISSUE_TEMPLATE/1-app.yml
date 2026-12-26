@@ -1,0 +1,61 @@
+name: Turbo C++ does not install or open
+description: Setup stops, nothing opens after "Start Turbo C++", or a file or project is missing.
+title: "[App] "
+labels: ["app"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Try this first:**
+        - **Windows 11:** install [version 4.0](https://developerinsider.co/download-turbo-c-for-windows-11/). It solves most of these problems.
+        - **Windows 7:** install the [.NET Framework](https://developerinsider.co/download-turbo-c-for-windows-7/#2-install-the-net-framework) before Turbo C++.
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is the problem?
+      options:
+        - Setup does not start, or it stops
+        - Turbo C++ does not open
+        - The screen turns black after "Start Turbo C++"
+        - I cannot create, open or save a file or project
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Windows 11
+        - Windows 10
+        - Windows 8 or 8.1
+        - Windows 7
+        - Mac with Apple silicon (M1 or newer)
+        - Mac with Intel processor
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: Version of Turbo C++
+      description: "On Windows, the start window of 3.2 is dark and the one of 4.0 is light. On a Mac, it is 4.0."
+      options:
+        - "4.0"
+        - "3.2"
+        - I do not know
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happens?
+      description: Write what you click and what you see then. Short sentences are fine.
+      placeholder: "Example: I click Start Turbo C++. The screen turns black for a second. Then I see the start window again."
+    validations:
+      required: true
+      min_length: 20
+  - type: upload
+    id: picture
+    attributes:
+      label: Picture or video
+      description: Not required, but it helps a lot. A photo from your phone is fine.

@@ -1,0 +1,20 @@
+name: Suggest an idea
+description: Something you miss in Turbo C++ for Windows or Mac.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: We can change the setup, the start window and the settings of the screen. The old editor and compiler stay as they are.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      placeholder: "Example: Please add a button that opens the folder with my programs."
+    validations:
+      required: true
+      min_length: 20
+  - type: textarea
+    id: reason
+    attributes:
+      label: How would it help you?

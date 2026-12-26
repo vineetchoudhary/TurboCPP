@@ -50,9 +50,9 @@ All files are also on [GitHub Releases](https://github.com/vineetchoudhary/Turbo
 - [Common issues](https://developerinsider.co/solution-of-common-turbo-c-issues/) 
 - [IDE shortcuts](https://developerinsider.co/turbo-c-shortcuts/) 
 - [C/C++ tutorials](https://developerinsider.co/c-and-cpp-insider/) 
-- [Report a problem](https://github.com/vineetchoudhary/TurboCPP/issues)
+- [Report a problem](https://github.com/vineetchoudhary/TurboCPP/issues/new/choose)
 
-Include your app version, OS, processor, and steps to reproduce when reporting a problem.
+To report a problem, choose the form that fits. It asks only what is needed to help you.
 
 ## License
 

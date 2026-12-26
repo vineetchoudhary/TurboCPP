@@ -1,0 +1,63 @@
+name: Mouse, keyboard or screen problem
+description: The mouse or keyboard stops, a key types the wrong character, or full screen does not work.
+title: "[DOSBox] "
+labels: ["dosbox"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Try this first:**
+        - **The mouse is stuck:** press **Ctrl+F10** to free it. Press it again to use the mouse in Turbo C++.
+        - **No key works:** your antivirus may block the keyboard. [This helps](https://developerinsider.co/keyboard-is-not-working-only-for-turbo-c/).
+        - **Windows 11:** install [version 4.0](https://developerinsider.co/download-turbo-c-for-windows-11/).
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is the problem?
+      options:
+        - The mouse or keyboard stops after I run a program
+        - "Some keys type the wrong character or nothing, for example # { } = \""
+        - The keyboard does not work at all
+        - Full screen or Alt+Enter does not work
+        - The window has the wrong size or colors, or it is slow
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Windows 11
+        - Windows 10
+        - Windows 8 or 8.1
+        - Windows 7
+        - Mac with Apple silicon (M1 or newer)
+        - Mac with Intel processor
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: Version of Turbo C++
+      description: "On Windows, the start window of 3.2 is dark and the one of 4.0 is light. On a Mac, it is 4.0."
+      options:
+        - "4.0"
+        - "3.2"
+        - I do not know
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happens?
+      description: Write what you do and what you see then. If a key types the wrong character, also write the language of your keyboard.
+      placeholder: "Example: I run my program with Ctrl+F9. Then I cannot click on any menu."
+    validations:
+      required: true
+      min_length: 20
+  - type: upload
+    id: picture
+    attributes:
+      label: Picture or video
+      description: Not required, but it helps a lot. A photo from your phone is fine.
