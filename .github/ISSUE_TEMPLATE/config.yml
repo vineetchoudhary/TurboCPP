@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Common problems and solutions
+  - name: "Look here first: solutions to common problems"
     url: https://developerinsider.co/solution-of-common-turbo-c-issues/
-    about: Look here first. Many problems have a quick answer.
+    about: Many problems have a quick answer, so you do not have to wait for us.
   - name: Download Turbo C++ for your computer
     url: https://developerinsider.co/turbocpp/
     about: For Windows 11, 10, 8 and 7, and for Mac. An old version causes many problems.

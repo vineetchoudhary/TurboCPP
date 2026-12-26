@@ -6,9 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Try this first:**
-        - **The mouse is stuck:** press **Ctrl+F10** to free it. Press it again to use the mouse in Turbo C++.
-        - **No key works:** your antivirus may block the keyboard. [This helps](https://developerinsider.co/keyboard-is-not-working-only-for-turbo-c/).
+        **Please look at the [solutions to common problems](https://developerinsider.co/solution-of-common-turbo-c-issues/) first.** Many problems have a quick answer there, so you do not have to wait for us.
+
+        The most common ones:
+        - **The mouse stops after you run a program:** press **Alt+Space**, then **R**. [Why this happens](https://developerinsider.co/after-sometime-mouse-pointer-is-getting-stuck/)
+        - **The mouse pointer does not leave the window:** press **Ctrl+F10**, or **Cmd+F10** on a Mac.
+        - **Some keys type a wrong character:** [use the keys of a US keyboard](https://developerinsider.co/turbo-cpp-types-wrong-characters/).
+        - **No key works:** [your antivirus may block the keyboard](https://developerinsider.co/keyboard-is-not-working-only-for-turbo-c/).
         - **Windows 11:** install [version 4.0](https://developerinsider.co/download-turbo-c-for-windows-11/).
   - type: dropdown
     id: problem

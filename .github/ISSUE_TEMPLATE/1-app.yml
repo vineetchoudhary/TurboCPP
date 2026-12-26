@@ -6,9 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Try this first:**
-        - **Windows 11:** install [version 4.0](https://developerinsider.co/download-turbo-c-for-windows-11/). It solves most of these problems.
+        **Please look at the [solutions to common problems](https://developerinsider.co/solution-of-common-turbo-c-issues/) first.** Many problems have a quick answer there, so you do not have to wait for us.
+
+        The most common ones:
+        - **Nothing opens, or the screen turns black:** [switch off full screen](https://developerinsider.co/turbo-cpp-not-opening-or-black-screen/).
+        - **Windows 11:** install [version 4.0](https://developerinsider.co/download-turbo-c-for-windows-11/).
         - **Windows 7:** install the [.NET Framework](https://developerinsider.co/download-turbo-c-for-windows-7/#2-install-the-net-framework) before Turbo C++.
+        - **A saved program is missing:** [type `*.C` in the Open window](https://developerinsider.co/how-to-save-and-open-a-program-in-turbo-cpp/#a-saved-program-is-missing-in-the-open-window).
   - type: dropdown
     id: problem
     attributes:

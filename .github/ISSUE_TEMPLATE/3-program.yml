@@ -6,13 +6,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        The editor and the compiler are the original Turbo C++ from the 1990s. We cannot change them, but we can often help.
+        **Please look at the [solutions to common problems](https://developerinsider.co/solution-of-common-turbo-c-issues/) first.** Many problems have a quick answer there, so you do not have to wait for us.
 
-        **Try this first:**
-        - **You do not see the output:** press **Alt+F5**.
-        - **"Unable to open include file":** check the [directories](https://developerinsider.co/turbo-cpp-error-unable-to-open-include-file-stdio-h/).
-        - **"Declaration is not allowed here":** in a `.C` file, write all variables at the top, before `clrscr();`.
-        - **C++ from a new book or website:** write `#include <iostream.h>` and remove `using namespace std;`.
+        The most common ones:
+        - **You do not see the output:** press **Alt+F5**. [More ways](https://developerinsider.co/how-to-see-the-output-in-turbo-cpp/)
+        - **"Unable to open include file":** for `IOSTREAM`, [change the header](https://developerinsider.co/turbo-cpp-error-unable-to-open-include-file-iostream/). For `STDIO.H`, [correct the directories](https://developerinsider.co/turbo-cpp-error-unable-to-open-include-file-stdio-h/).
+        - **Another error message:** [see what it means](https://developerinsider.co/common-compiler-errors-in-turbo-cpp/).
+        - **"BGI Error":** [correct the path to the graphics files](https://developerinsider.co/turbo-cpp-bgi-error-graphics-not-initialized/).
+
+        The editor and the compiler are the original Turbo C++ from the 1990s. We cannot change them, but we can often help.
   - type: dropdown
     id: problem
     attributes:
