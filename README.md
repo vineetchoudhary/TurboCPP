@@ -7,7 +7,7 @@ Run the classic Borland Turbo C/C++ IDE with native Windows and macOS launchers 
 
 ## Download
 
-**[Download Turbo C++](https://developerinsider.co/turbocpp/)** from the official page. It opens the right download and installation guide for your computer.
+**[Download Turbo C++](https://developerinsider.co/turbocpp/)** from our website. It opens the right download and installation guide for your computer.
 
 | Platform | Version | Download and guide |
 | --- | --- | --- |
