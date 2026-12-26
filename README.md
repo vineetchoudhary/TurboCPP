@@ -7,17 +7,20 @@ Run the classic Borland Turbo C/C++ IDE with native Windows and macOS launchers 
 
 ## Download
 
-[Official download page](https://developerinsider.co/turbocpp) · [GitHub Releases](https://github.com/vineetchoudhary/TurboCPP/releases)
+**[Download Turbo C++](https://developerinsider.co/turbocpp/)** from the official page. It opens the right download and installation guide for your computer.
 
-| Platform | Launcher Version | Package Download Link |
+| Platform | Version | Download and guide |
 | --- | --- | --- |
-| Windows 11 x64 | 4.0 | [TurboCPP-Windows-x64-Setup.exe](https://github.com/vineetchoudhary/TurboCPP/releases/download/v4.0/TurboCPP-Windows-x64-Setup.exe) |
-| macOS 14+, Apple silicon | 4.0 | [TurboCPP-macOS-arm64.dmg](https://github.com/vineetchoudhary/TurboCPP/releases/download/v4.0/TurboCPP-macOS-arm64.dmg) |
-| macOS 12+, Intel | 4.0 | [TurboCPP-macOS-x86_64.dmg](https://github.com/vineetchoudhary/TurboCPP/releases/download/v4.0/TurboCPP-macOS-x86_64.dmg) |
-| Windows 10 / 8.1 / 8 | 3.2 | [Legacy Turbo.C.3.2.zip](https://github.com/vineetchoudhary/TurboCPP/releases/download/v3.2/Turbo.C.3.2.zip) |
-| Windows 7 | 3.2 | [Legacy Turbo.C.3.2.Net4.5.zip](https://github.com/vineetchoudhary/TurboCPP/releases/download/v3.2/Turbo.C.3.2.Net4.5.zip), requires .NET Framework 4.5 |
+| Windows 11 x64 | 4.0 | [Turbo C++ for Windows 11](https://developerinsider.co/download-turbo-c-for-windows-11/) |
+| Windows 10 | 3.2 | [Turbo C++ for Windows 10](https://developerinsider.co/download-turbo-c-for-windows-10/) |
+| Windows 8 and 8.1 | 3.2 | [Turbo C++ for Windows 8 and 8.1](https://developerinsider.co/download-turbo-c-for-windows-8/) |
+| Windows 7 | 3.2 | [Turbo C++ for Windows 7](https://developerinsider.co/download-turbo-c-for-windows-7/), requires .NET Framework 4.5 |
+| macOS 14+, Apple silicon | 4.0 | [Turbo C++ for Mac with Apple silicon](https://developerinsider.co/download-turbo-c-for-macos-on-apple-silicon/) |
+| macOS 12+, Intel | 4.0 | [Turbo C++ for Mac with Intel processor](https://developerinsider.co/download-turbo-c-for-macos-on-intel-macs/) |
 
 **Version 4.0 requires Windows 11 x64 or a supported Mac.** The Windows installer bundles .NET and DOSBox and Mac packages bundle DOSBox and need no .NET or Homebrew.
+
+All files are also on [GitHub Releases](https://github.com/vineetchoudhary/TurboCPP/releases).
 
 ## Features
 
@@ -35,7 +38,7 @@ Run the classic Borland Turbo C/C++ IDE with native Windows and macOS launchers 
 
 ### Windows 10 or older
 
-![Turbo C++ 4.0 on Windows 10](screenshot/TurboCPP-Windows10.png)
+![Turbo C++ 3.2 on Windows 10](screenshot/TurboCPP-Windows10.png)
 
 ### macOS
 
@@ -43,6 +46,7 @@ Run the classic Borland Turbo C/C++ IDE with native Windows and macOS launchers 
 
 ## Help
 
+- [Installation guide for Windows 11](https://developerinsider.co/complete-turbo-c-installation-guide-for-windows-11/)
 - [Common issues](https://developerinsider.co/solution-of-common-turbo-c-issues/) 
 - [IDE shortcuts](https://developerinsider.co/turbo-c-shortcuts/) 
 - [C/C++ tutorials](https://developerinsider.co/c-and-cpp-insider/) 
