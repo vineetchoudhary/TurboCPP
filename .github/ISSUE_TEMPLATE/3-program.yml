@@ -54,6 +54,7 @@ body:
         - Windows 7
         - Mac with Apple silicon (M1 or newer)
         - Mac with Intel processor
+        - Linux (Ubuntu, Debian, Fedora or another one)
     validations:
       required: true
   - type: upload

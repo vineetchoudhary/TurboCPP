@@ -10,7 +10,7 @@ body:
 
         The most common ones:
         - **Nothing opens, or the screen turns black:** [switch off full screen](https://developerinsider.co/turbo-cpp-not-opening-or-black-screen/).
-        - **Windows 11:** install [version 4.0](https://developerinsider.co/download-turbo-c-for-windows-11/).
+        - **Windows 11:** install [version 4.1](https://developerinsider.co/download-turbo-c-for-windows-11/).
         - **Windows 7:** install the [.NET Framework](https://developerinsider.co/download-turbo-c-for-windows-7/#2-install-the-net-framework) before Turbo C++.
         - **A saved program is missing:** [type `*.C` in the Open window](https://developerinsider.co/how-to-save-and-open-a-program-in-turbo-cpp/#a-saved-program-is-missing-in-the-open-window).
   - type: dropdown
@@ -36,14 +36,16 @@ body:
         - Windows 7
         - Mac with Apple silicon (M1 or newer)
         - Mac with Intel processor
+        - Linux (Ubuntu, Debian, Fedora or another one)
     validations:
       required: true
   - type: dropdown
     id: version
     attributes:
       label: Version of Turbo C++
-      description: "On Windows, the start window of 3.2 is dark and the one of 4.0 is light. On a Mac, it is 4.0."
+      description: "On Windows, the start window of 3.2 is dark, and the one of 4.0 and 4.1 is light. The list of installed apps shows the exact number. On Linux, it is 4.1."
       options:
+        - "4.1"
         - "4.0"
         - "3.2"
         - I do not know
