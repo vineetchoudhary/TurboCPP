@@ -9,17 +9,22 @@ Run the classic Borland Turbo C/C++ IDE with native Windows, macOS and Linux lau
 
 **[Download Turbo C++](https://developerinsider.co/turbocpp/)** from our website. It opens the right download and installation guide for your computer.
 
-| Platform | Version | Download and guide |
-| --- | --- | --- |
-| Windows 11 x64 | 4.1 | [Turbo C++ for Windows 11](https://developerinsider.co/download-turbo-c-for-windows-11/) |
-| Windows 10 | 3.2 | [Turbo C++ for Windows 10](https://developerinsider.co/download-turbo-c-for-windows-10/) |
-| Windows 8 and 8.1 | 3.2 | [Turbo C++ for Windows 8 and 8.1](https://developerinsider.co/download-turbo-c-for-windows-8/) |
-| Windows 7 | 3.2 | [Turbo C++ for Windows 7](https://developerinsider.co/download-turbo-c-for-windows-7/), requires .NET Framework 4.5 |
-| macOS 14+, Apple silicon | 4.1 | [Turbo C++ for Mac with Apple silicon](https://developerinsider.co/download-turbo-c-for-macos-on-apple-silicon/) |
-| macOS 12+, Intel | 4.1 | [Turbo C++ for Mac with Intel processor](https://developerinsider.co/download-turbo-c-for-macos-on-intel-macs/) |
-| Ubuntu 24.04 and 26.04 LTS, x64 | 4.1 | [Turbo C++ for Ubuntu](https://developerinsider.co/download-turbo-c-for-ubuntu/) |
-| Debian 13, x64 | 4.1 | [Turbo C++ for Debian](https://developerinsider.co/download-turbo-c-for-debian/) |
-| Fedora 44, x64 | 4.1 | [Turbo C++ for Fedora](https://developerinsider.co/download-turbo-c-for-fedora/) |
+<table>
+  <thead>
+    <tr><th>Platform</th><th>System</th><th>Version</th><th>Download and guide</th></tr>
+  </thead>
+  <tbody>
+    <tr><th rowspan="4" align="left">Windows</th><td>Windows 11 x64</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-windows-11/">Turbo C++ for Windows 11</a></td></tr>
+    <tr><td>Windows 10</td><td>3.2</td><td><a href="https://developerinsider.co/download-turbo-c-for-windows-10/">Turbo C++ for Windows 10</a></td></tr>
+    <tr><td>Windows 8 and 8.1</td><td>3.2</td><td><a href="https://developerinsider.co/download-turbo-c-for-windows-8/">Turbo C++ for Windows 8 and 8.1</a></td></tr>
+    <tr><td>Windows 7</td><td>3.2</td><td><a href="https://developerinsider.co/download-turbo-c-for-windows-7/">Turbo C++ for Windows 7</a>, requires .NET Framework 4.5</td></tr>
+    <tr><th rowspan="3" align="left">Linux</th><td>Ubuntu 24.04 and 26.04 LTS, x64</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-ubuntu/">Turbo C++ for Ubuntu</a></td></tr>
+    <tr><td>Debian 13, x64</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-debian/">Turbo C++ for Debian</a></td></tr>
+    <tr><td>Fedora 44, x64</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-fedora/">Turbo C++ for Fedora</a></td></tr>
+    <tr><th rowspan="2" align="left">macOS</th><td>macOS 14+, Apple silicon</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-macos-on-apple-silicon/">Turbo C++ for Mac with Apple silicon</a></td></tr>
+    <tr><td>macOS 12+, Intel</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-macos-on-intel-macs/">Turbo C++ for Mac with Intel processor</a></td></tr>
+  </tbody>
+</table>
 
 **Version 4.1 requires Windows 11 x64, a supported Mac or one of these Linux systems.** The Windows installer and the Linux packages bundle .NET and DOSBox. Mac packages bundle DOSBox and need no .NET or Homebrew.
 
