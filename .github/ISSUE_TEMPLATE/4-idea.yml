@@ -1,5 +1,5 @@
 name: Suggest an idea
-description: Something you miss in Turbo C++ for Windows or Mac.
+description: Something you miss in Turbo C++ for Windows, Mac, Linux or Android.
 title: "[Idea] "
 labels: ["enhancement"]
 body:

@@ -46,7 +46,7 @@ body:
   - type: dropdown
     id: system
     attributes:
-      label: Your computer
+      label: Your computer or phone
       options:
         - Windows 11
         - Windows 10
@@ -55,6 +55,7 @@ body:
         - Mac with Apple silicon (M1 or newer)
         - Mac with Intel processor
         - Linux (Ubuntu, Debian, Fedora or another one)
+        - Android phone, tablet or laptop
     validations:
       required: true
   - type: upload

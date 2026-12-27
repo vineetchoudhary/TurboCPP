@@ -28,7 +28,7 @@ body:
   - type: dropdown
     id: system
     attributes:
-      label: Your computer
+      label: Your computer or phone
       options:
         - Windows 11
         - Windows 10
@@ -37,13 +37,14 @@ body:
         - Mac with Apple silicon (M1 or newer)
         - Mac with Intel processor
         - Linux (Ubuntu, Debian, Fedora or another one)
+        - Android phone, tablet or laptop
     validations:
       required: true
   - type: dropdown
     id: version
     attributes:
       label: Version of Turbo C++
-      description: "On Windows, the start window of 3.2 is dark, and the one of 4.0 and 4.1 is light. The list of installed apps shows the exact number. On Linux, it is 4.1."
+      description: "On Windows, the start window of 3.2 is dark, and the one of 4.0 and 4.1 is light. The list of installed apps shows the exact number. On Linux and Android, it is 4.1."
       options:
         - "4.1"
         - "4.0"

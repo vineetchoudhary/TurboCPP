@@ -3,9 +3,9 @@ contact_links:
   - name: "Look here first: solutions to common problems"
     url: https://developerinsider.co/solution-of-common-turbo-c-issues/
     about: Many problems have a quick answer, so you do not have to wait for us.
-  - name: Download Turbo C++ for your computer
+  - name: Download Turbo C++ for your computer or phone
     url: https://developerinsider.co/turbocpp/
-    about: For Windows 11, 10, 8 and 7, for Mac and for Linux. An old version causes many problems.
+    about: For Windows 11, 10, 8 and 7, for Mac, Linux and Android. An old version causes many problems.
   - name: Learn C and C++ with examples
     url: https://developerinsider.co/c-programming-language-example-by-topics/
     about: All examples work in Turbo C++. We cannot solve homework here.
