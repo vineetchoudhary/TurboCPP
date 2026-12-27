@@ -1,13 +1,13 @@
-# Turbo C++ for Windows, macOS and Linux
+# Turbo C++ for Windows, macOS, Linux and Android
 
 [![GitHub downloads](https://img.shields.io/github/downloads/vineetchoudhary/TurboCPP/total?style=flat-square)](https://github.com/vineetchoudhary/TurboCPP/releases)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square)](LICENSE)
 
-Run the classic Borland Turbo C/C++ IDE with native Windows, macOS and Linux launchers and bundled DOSBox. Compile and run legacy C/C++ programs.
+Run the classic Borland Turbo C/C++ IDE with native apps for Windows, macOS, Linux and Android and bundled DOSBox. Compile and run legacy C/C++ programs.
 
 ## Download
 
-**[Download Turbo C++](https://developerinsider.co/turbocpp/)** from our website. It opens the right download and installation guide for your computer.
+**[Download Turbo C++](https://developerinsider.co/turbocpp/)** from our website. It opens the right download and installation guide for your device.
 
 <table>
   <thead>
@@ -23,10 +23,11 @@ Run the classic Borland Turbo C/C++ IDE with native Windows, macOS and Linux lau
     <tr><td>Fedora 44, x64</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-fedora/">Turbo C++ for Fedora</a></td></tr>
     <tr><th rowspan="2" align="left">macOS</th><td>macOS 14+, Apple silicon</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-macos-on-apple-silicon/">Turbo C++ for Mac with Apple silicon</a></td></tr>
     <tr><td>macOS 12+, Intel</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-macos-on-intel-macs/">Turbo C++ for Mac with Intel processor</a></td></tr>
+    <tr><th align="left">Android</th><td>Phones, tablets and laptops with Android 10+</td><td>4.1</td><td><a href="https://developerinsider.co/download-turbo-c-for-android/">Turbo C++ for Android</a></td></tr>
   </tbody>
 </table>
 
-**Version 4.1 requires Windows 11 x64, a supported Mac or one of these Linux systems.** The Windows installer and the Linux packages bundle .NET and DOSBox. Mac packages bundle DOSBox and need no .NET or Homebrew.
+**Version 4.1 requires Windows 11 x64, a supported Mac, one of these Linux systems or Android 10.** The Windows installer and the Linux packages bundle .NET and DOSBox. Mac packages bundle DOSBox and need no .NET or Homebrew. The Android app needs no other app.
 
 All files are also on [GitHub Releases](https://github.com/vineetchoudhary/TurboCPP/releases).
 
@@ -56,6 +57,10 @@ All files are also on [GitHub Releases](https://github.com/vineetchoudhary/Turbo
 ### Linux
 
 ![Turbo C++ 4.1 on Ubuntu](screenshot/TurboCPP-Linux.png)
+
+### Android
+
+![Turbo C++ 4.1 on an Android phone](screenshot/TurboCPP-Android.png)
 
 ## Help
 
